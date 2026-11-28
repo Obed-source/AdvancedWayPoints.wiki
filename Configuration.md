@@ -1,5 +1,3 @@
-# config.yml
-
 Every option of `plugins/AdvancedWayPoints/config.yml`. Run `/wp restart` after editing it.
 
 Feature options have their own pages:

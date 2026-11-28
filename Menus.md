@@ -1,5 +1,3 @@
-# Menus
-
 ## Waypoint menu
 
 `/wp menu` lists every waypoint as a map with its world, coordinates, distance, creation date and status.

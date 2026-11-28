@@ -1,5 +1,3 @@
-# Commands
-
 The base command is `/waypoints` with the alias `/wp`. Both can be renamed in `config.yml` (`command.name` and `command.aliases`, full restart needed).
 
 `<id>` is the waypoint's short code. Shift + click an entry in `/wp list` to insert it into the chat, or set `list.show-id-on-hover: true` to see it on hover. The exact waypoint name also works.

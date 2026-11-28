@@ -1,5 +1,3 @@
-# Updates
-
 ## Automatic updates
 
 ```yaml

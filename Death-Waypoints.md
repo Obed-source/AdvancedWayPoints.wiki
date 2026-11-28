@@ -1,5 +1,3 @@
-# Death Waypoints
-
 When a player dies, a waypoint is created where they died. Its label shows the distance and a countdown. When the countdown reaches zero, the waypoint is removed.
 
 ![Death waypoint](https://i.ibb.co/nqLpkbS4/awp-death-waypoint-example.jpg)

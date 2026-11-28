@@ -1,5 +1,3 @@
-# Languages and Messages
-
 Every text players read is in `plugins/AdvancedWayPoints/lang/<language>.yml`: chat messages, help pages, the chat list, menu titles, item names, lore lines and color names.
 
 Included languages:

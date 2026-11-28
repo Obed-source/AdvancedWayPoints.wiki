@@ -1,5 +1,3 @@
-# Developer API
-
 AdvancedWayPoints registers its API in Bukkit's `ServicesManager`.
 
 ## Setup

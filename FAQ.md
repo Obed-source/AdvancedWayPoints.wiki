@@ -1,5 +1,3 @@
-# FAQ
-
 ### The label doesn't appear far away
 
 Labels are drawn at `display.max-render-distance` (28 by default) in the waypoint's direction, because clients only render entities near them. If you raised it, keep it below the entity tracking range in `spigot.yml`.

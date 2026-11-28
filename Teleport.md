@@ -1,5 +1,3 @@
-# Teleport
-
 Players can teleport to their waypoints with:
 
 - Shift + left click in the menu (`teleport.shortcut`)

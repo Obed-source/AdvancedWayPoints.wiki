@@ -1,5 +1,3 @@
-# PlaceholderAPI
-
 When PlaceholderAPI is installed, AdvancedWayPoints registers the identifier `awp`. No eCloud download is needed.
 
 ## General

@@ -1,5 +1,3 @@
-# sounds.yml
-
 One sound per action. The same action plays the same sound from a command or from a menu.
 
 ```yaml

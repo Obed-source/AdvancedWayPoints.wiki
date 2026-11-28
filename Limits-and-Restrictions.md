@@ -1,5 +1,3 @@
-# Limits and Restrictions
-
 ## Waypoint limit
 
 | Setting | Effect |

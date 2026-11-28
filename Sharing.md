@@ -1,5 +1,3 @@
-# Sharing
-
 `/wp share <id> <player>`, or the *Share* button in the edit menu, sends an online player a request in chat with **[Accept]** and **[Decline]** buttons.
 
 - If they accept, they get their own copy, visible right away.

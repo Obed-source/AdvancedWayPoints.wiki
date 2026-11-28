@@ -1,5 +1,3 @@
-# Permissions
-
 The plugin grants nothing on its own beyond the defaults below. Use a permission plugin such as LuckPerms to change them.
 
 ## Player features

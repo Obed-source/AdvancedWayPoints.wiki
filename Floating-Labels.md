@@ -1,5 +1,3 @@
-# Floating Labels
-
 Every visible waypoint is drawn as a Text Display label that faces the player, with the distance next to the name.
 
 ![Waypoint label](https://i.ibb.co/YTcv7xRj/awp-one-waypoint.jpg)

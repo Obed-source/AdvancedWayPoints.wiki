@@ -1,5 +1,3 @@
-# Economy and Costs
-
 Creating, sharing and teleporting can cost money (Vault) or items from the player's inventory. Every cost is off by default.
 
 - `wp.bypass.cost` skips every cost.
