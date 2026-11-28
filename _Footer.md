@@ -1,0 +1,1 @@
+AdvancedWayPoints by Obed-Source · [Source code](https://github.com/Obed-source/AdvancedWayPoints) · [Releases](https://github.com/Obed-source/AdvancedWayPoints/releases) · [Discord](https://discord.gg/Gwwqu9c4rz)
